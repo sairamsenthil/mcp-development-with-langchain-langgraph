@@ -272,24 +272,22 @@ mcp-development-with-langchain-langgraph/
 ├── README.md
 ├── .gitignore
 │
-└── projects/
-    │
-    ├── flight-mcp-server/
-    │   ├── server.py
-    │   ├── client.py
-    │   ├── requirements.txt
-    │   ├── tools/
-    │   ├── resources/
-    │   ├── prompts/
-    │   └── services/
-    │
-    ├── flight-langchain-agent/
-    │   ├── agent.py
-    │   └── requirements.txt
-    │
-    └── flight-langgraph-agent/
-        ├── agent.py
-        └── requirements.txt
+├── flight-mcp-server/
+│   ├── server.py
+│   ├── client.py
+│   ├── requirements.txt
+│   ├── tools/
+│   ├── resources/
+│   ├── prompts/
+│   └── services/
+│
+├── flight-langchain-agent/
+│   ├── agent.py
+│   └── requirements.txt
+│
+└── flight-langgraph-agent/
+    ├── agent.py
+    └── requirements.txt
 ```
 
 ## Future Improvements
